@@ -7,3 +7,5 @@ Welcome to the Machine-Learning wiki!
 [**Stanford Machine Learning** notes](http://www.holehouse.org/mlclass/)
 
 [7 Steps to Mastering Machine Learning With Python](http://www.kdnuggets.com/2015/11/seven-steps-machine-learning-python.html)
+
+[How to learn Machine Learning](https://elitedatascience.com/learn-machine-learning)
